@@ -39,12 +39,6 @@
 }
 
 
-li:hover{
-    text-decoration: underline;
-    text-decoration-style: solid;
-    text-decoration-thickness: 2px;
-    color: white
-}
 
 .nav-links li a:hover{
   color: #FDE435;
@@ -76,6 +70,7 @@ li:hover{
 .logo-container h2 {
   margin: 0; 
    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+  
 }
 
 #home-page .container {
@@ -167,14 +162,8 @@ li:hover{
   display: flex;
   align-items: center;
   overflow: hidden; 
-  background-image: 
-    radial-gradient(
-      circle 280px at 75% 50%, 
-      rgba(255, 230, 150, 0.15) 0%, 
-      rgba(12, 12, 12, 0.55) 45%, 
-      rgba(12, 12, 12, 0.94) 100%
-    ), 
-    url(public/bckrnd.jpeg);
+  box-sizing: border-box;
+  background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 55%), linear-gradient(rgba(12, 12, 12, 0.80), rgba(12, 12, 12, 0.94)), url(public/bckrnd.jpeg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -281,55 +270,24 @@ p + p{
    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
 }
 
+
 #portfolio .container2 {
-    height: 100vh;
-    width: 100%;
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#contact .logo {
-   height: 40px; 
-  width: auto; 
-  position: static; 
-  opacity: 1;
-  animation: none; 
-   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
-}
-
-
-.logo-container4 {
+  height: auto;
+  width: 100%;
+  margin-bottom: 25px;
+  position: relative;
   display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 5px;
-}
-
-
-.logo-container4 h2 {
-  margin: 0; 
-   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
-}
-
-#contact .container4 {
-    height: 100vh;
-    width: 100%;
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
 
 .container3 {
     position: relative;
-    width: 820px;
+    width: 890px;
     max-width: 95%;
-    height: 540px;
-    margin: 40px auto;
+    height: 580px;
+    margin: 0 auto;
     background: #1a1a1a;
     border-radius: 20px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
@@ -337,8 +295,8 @@ p + p{
 }
 
 .container3 .slide .item {
-    width: 140px;
-    height: 210px;
+    width: 180px;
+    height: 320px;
     position: absolute;
     top: calc(50% - 105px);
     border-radius: 16px;
@@ -399,12 +357,26 @@ p + p{
 }
 
 .content button {
-  padding: 10px 20px;
+  padding: 8px 18px;
   border: none;
   cursor: pointer;
   margin-top: 20px;
+  color: #000;
   opacity: 0;
   animation: animate 0.5s ease-in-out 0.25s forwards;
+  font-size: 11px;
+}
+
+
+.content button a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.content button:hover{
+  background: rgb(218, 218, 218);
 }
 
 @keyframes animate {
@@ -436,24 +408,104 @@ p + p{
   margin: 0 5px;
   border: 0.2px solid #000;
   transition: 0.3s;
+
 }
+
 
 .button button:hover {
   background: rgb(218, 218, 218);
-  color: #fff;
 }
 
 #portfolio {
     min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 90px 20px 40px;
+  box-sizing: border-box;
+  background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 55%), linear-gradient(rgba(12, 12, 12, 0.80), rgba(12, 12, 12, 0.94)), url(public/bckrnd.jpeg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+#contact{
+    min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 90px 20px 40px;
+  box-sizing: border-box;
+  background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 55%), linear-gradient(rgba(12, 12, 12, 0.80), rgba(12, 12, 12, 0.94)), url(public/bckrnd.jpeg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+#contact .logo {
+   height: 40px; 
+  width: auto; 
+  position: static; 
+  opacity: 1;
+  animation: none; 
+   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+}
+
+.logo-container4 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+.logo-container4 h2 {
+  margin: 0; 
+   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+}
+
+#contact .container4 {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 80px 20px;
-    background-image:  radial-gradient(circle at center, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 55%),
-       linear-gradient(rgba(12, 12, 12, 0.80), rgba(12, 12, 12, 0.94)),
-        url(public/bckrnd.jpeg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+}
+
+
+
+#Entertainment .logo {
+   height: 40px; 
+  width: auto; 
+  position: static; 
+  opacity: 1;
+  animation: none; 
+   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+
+  }
+
+.logo-container7 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.logo-container7 h2 {
+  margin: 0; 
+   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+}
+
+#Entertainment .container7{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
